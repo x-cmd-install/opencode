@@ -1,0 +1,211 @@
+about:
+  description: "The open source coding agent."
+  license: MIT
+  homepage: https://opencode.ai
+  head: 4ba1327
+  archived: false
+  latestVersion: "v2.4.3"
+  latestRelease: "v2.4.3"
+  latestPrerelease: "pr-38252-videos"
+  collectedAt: 2026-12-02T22:52:56Z
+timeline:
+  created: 2025-04-30
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-29
+  lastRelease: 2026-11-29
+  lastPrerelease: 2026-07-22
+popularity:
+  star: 230681
+  watcher: 879
+  fork: 31506
+  release: 905
+  contributor: 1115
+  pullRequest: 31366
+  issue: 35580
+language:
+  TypeScript: 66112574
+  MDX: 24564606
+  Rust: 12296203
+  CSS: 2218397
+  JavaScript: 81451
+  Shell: 46364
+  Python: 23938
+  Nix: 14202
+  HTML: 12278
+  NSIS: 9808
+  PowerShell: 6681
+  Dockerfile: 533
+totalBytes: 105387035
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 13
+    mergedPR: 1884
+    openPR: 1180
+    closedIssue: 1615
+    openIssue: 1261
+    commit: 1688
+  last60d:
+    since: 2026-10-03
+    release: 29
+    mergedPR: 3650
+    openPR: 1222
+    closedIssue: 4640
+    openIssue: 2305
+    commit: 3913
+  last90d:
+    since: 2026-09-03
+    release: 36
+    mergedPR: 4807
+    openPR: 1230
+    closedIssue: 7238
+    openIssue: 2740
+    commit: 5118
+  last180d:
+    since: 2026-06-05
+    release: 91
+    mergedPR: 8284
+    openPR: 1234
+    closedIssue: 15077
+    openIssue: 2928
+    commit: 7083
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 12317
+    openPR: 1234
+    closedIssue: 29265
+    openIssue: 2941
+    commit: 15951
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 13348
+    openPR: 1234
+    closedIssue: 32639
+    openIssue: 2941
+    commit: 23823
+total:
+  release: 905
+  mergedPR: 13351
+  openPR: 1234
+  closedIssue: 32639
+  openIssue: 2941
+  commit: 23823
+---
+path: /home/runner/.x-repo/github.com/anomalyco/opencode
+collectedAt: 2026-12-02T22:53:55Z
+loc:
+  TypeScript:
+    code: 1116914
+    comments: 58975
+    blanks: 113610
+    files: 6971
+  Rust:
+    code: 281828
+    comments: 4650
+    blanks: 22415
+    files: 739
+  Tsx:
+    code: 270623
+    comments: 10171
+    blanks: 27403
+    files: 1186
+  Json:
+    code: 200721
+    comments: 0
+    blanks: 7
+    files: 1183
+  Css:
+    code: 66524
+    comments: 4370
+    blanks: 10686
+    files: 263
+  Svg:
+    code: 16822
+    comments: 1
+    blanks: 9
+    files: 1500
+  Scheme:
+    code: 6720
+    comments: 600
+    blanks: 1717
+    files: 36
+  JavaScript:
+    code: 1833
+    comments: 354
+    blanks: 223
+    files: 34
+  Yaml:
+    code: 1682
+    comments: 0
+    blanks: 0
+    files: 54
+  Toml:
+    code: 830
+    comments: 103
+    blanks: 102
+    files: 43
+  Xml:
+    code: 769
+    comments: 0
+    blanks: 0
+    files: 17
+  Bash:
+    code: 536
+    comments: 18
+    blanks: 29
+    files: 3
+  Sh:
+    code: 498
+    comments: 116
+    blanks: 53
+    files: 18
+  Nix:
+    code: 352
+    comments: 81
+    blanks: 37
+    files: 5
+  Python:
+    code: 298
+    comments: 106
+    blanks: 32
+    files: 2
+  Sql:
+    code: 227
+    comments: 8
+    blanks: 3
+    files: 20
+  PowerShell:
+    code: 162
+    comments: 10
+    blanks: 18
+    files: 1
+  Html:
+    code: 141
+    comments: 4
+    blanks: 0
+    files: 9
+  Dockerfile:
+    code: 12
+    comments: 0
+    blanks: 4
+    files: 1
+  Markdown:
+    code: 0
+    comments: 30124
+    blanks: 10081
+    files: 394
+  Text:
+    code: 0
+    comments: 3569
+    blanks: 768
+    files: 85
+total:
+  code: 1972545
+  comments: 128398
+  blanks: 187980
+  files: 12564
+---
+
+---
