@@ -14,15 +14,15 @@ x install opencode
 
 ## Code insight
 
-Total: **1,946,846** lines of code across **10281** files in the top 5 languages.
+Total: **1,967,492** lines of code across **10342** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,101,275 | 58,324 | 111,731 | 6923 |
-| Rust | 281,480 | 4,648 | 22,389 | 739 |
-| Tsx | 266,547 | 10,051 | 26,788 | 1176 |
-| Json | 200,488 | 0 | 7 | 1183 |
-| Css | 66,175 | 4,354 | 10,633 | 260 |
+| TypeScript | 1,116,914 | 58,975 | 113,610 | 6971 |
+| Rust | 281,828 | 4,650 | 22,415 | 739 |
+| Tsx | 270,623 | 10,171 | 27,403 | 1186 |
+| Json | 200,721 | 0 | 7 | 1183 |
+| Css | 66,524 | 4,370 | 10,686 | 263 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,946,846** lines of code across **10281** files in the top 5 languages
 ## Release
 
 - **Latest**: `v2.4.3` (2026-11-29)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 230,424 · **Forks**: 31,443 · **Open issues**: 35,463 · **Contributors**: 1,111
+- **Stars**: 230,681 · **Forks**: 31,506 · **Open issues**: 35,580 · **Contributors**: 1,115
 
 ## Totals (cumulative)
 
-- **Releases**: 905 · **Merged PRs**: 13253 · **Open PRs**: 1267 · **Closed issues**: 32538 · **Open issues**: 2925 · **Commits**: 23727
+- **Releases**: 905 · **Merged PRs**: 13351 · **Open PRs**: 1234 · **Closed issues**: 32639 · **Open issues**: 2941 · **Commits**: 23823
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 13 | 1841 | 1156 | 1590 | 1258 | 1584 |
-| last60d | 2026-10-02 | 29 | 3586 | 1256 | 4611 | 2297 | 3809 |
-| 90d | 2026-09-02 | 37 | 4793 | 1263 | 7215 | 2733 | 5014 |
-| last180d | 2026-06-04 | 91 | 8235 | 1267 | 15097 | 2912 | 6979 |
-| 360d | 2025-12-06 | 100 | 12228 | 1267 | 29186 | 2925 | 15847 |
-| last720d | 2024-12-11 | 100 | 13250 | 1267 | 32538 | 2925 | 23727 |
+| 30d | 2026-11-02 | 13 | 1884 | 1180 | 1615 | 1261 | 1688 |
+| last60d | 2026-10-03 | 29 | 3650 | 1222 | 4640 | 2305 | 3913 |
+| 90d | 2026-09-03 | 36 | 4807 | 1230 | 7238 | 2740 | 5118 |
+| last180d | 2026-06-05 | 91 | 8284 | 1234 | 15077 | 2928 | 7083 |
+| 360d | 2025-12-07 | 100 | 12317 | 1234 | 29265 | 2941 | 15951 |
+| last720d | 2024-12-12 | 100 | 13348 | 1234 | 32639 | 2941 | 23823 |
 
 ## Release assets
 
@@ -96,17 +96,6 @@ Total: **1,946,846** lines of code across **10281** files in the top 5 languages
 | [opencode-windows-x64-baseline.zip](https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-x64-baseline.zip) | 78.1 MiB | `native/win/x64` |
 | [opencode-windows-x64.zip](https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-x64.zip) | 78.1 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **47** distros on [repology.org](https://repology.org/project/opencode). **9** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.4.3` | ✅ latest |
-| Homebrew | `2.4.3` | ✅ latest |
-| Nix unstable | `2.4.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.3.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for opencode lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `opencode` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -116,4 +105,4 @@ Install metadata for opencode lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:06:33Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:54:27Z._
