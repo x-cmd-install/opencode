@@ -14,15 +14,15 @@ x install opencode
 
 ## Code insight
 
-Total: **1,984,659** lines of code across **10412** files in the top 5 languages.
+Total: **1,993,240** lines of code across **10431** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,130,710 | 59,801 | 115,128 | 7028 |
-| Rust | 282,436 | 4,655 | 22,452 | 740 |
-| Tsx | 272,287 | 10,265 | 27,620 | 1190 |
-| Json | 201,133 | 0 | 7 | 1191 |
-| Css | 66,697 | 4,404 | 10,717 | 263 |
+| TypeScript | 1,137,979 | 60,810 | 115,583 | 7039 |
+| Rust | 283,087 | 4,670 | 22,497 | 740 |
+| Tsx | 272,306 | 10,269 | 27,636 | 1191 |
+| Json | 201,907 | 0 | 7 | 1198 |
+| Css | 66,563 | 4,406 | 10,695 | 263 |
 
 ## Source
 
@@ -32,60 +32,60 @@ Total: **1,984,659** lines of code across **10412** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `v2.4.4` (2026-12-03)
-- **Last commit**: 2026-12-04
+- **Latest**: `v2.4.5` (2026-12-04)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 230,887 · **Forks**: 31,542 · **Open issues**: 35,665 · **Contributors**: 1,115
+- **Stars**: 231,111 · **Forks**: 31,580 · **Open issues**: 35,749 · **Contributors**: 1,118
 
 ## Totals (cumulative)
 
-- **Releases**: 906 · **Merged PRs**: 13468 · **Open PRs**: 1220 · **Closed issues**: 32759 · **Open issues**: 2906 · **Commits**: 23940
+- **Releases**: 907 · **Merged PRs**: 13589 · **Open PRs**: 1225 · **Closed issues**: 32832 · **Open issues**: 2917 · **Commits**: 24061
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 14 | 1882 | 1099 | 1532 | 1171 | 1811 |
-| last60d | 2026-10-05 | 30 | 3682 | 1206 | 4611 | 2241 | 4036 |
-| 90d | 2026-09-05 | 35 | 4832 | 1216 | 7208 | 2696 | 5241 |
-| last180d | 2026-06-07 | 90 | 8367 | 1220 | 15057 | 2893 | 7206 |
-| 360d | 2025-12-09 | 100 | 12413 | 1220 | 29337 | 2906 | 16074 |
-| last720d | 2024-12-14 | 100 | 13465 | 1220 | 32759 | 2906 | 23940 |
+| 30d | 2026-11-05 | 15 | 1818 | 1113 | 1519 | 1160 | 1939 |
+| last60d | 2026-10-06 | 31 | 3769 | 1211 | 4603 | 2239 | 4164 |
+| 90d | 2026-09-06 | 36 | 4923 | 1220 | 7217 | 2704 | 5369 |
+| last180d | 2026-06-08 | 91 | 8470 | 1225 | 15037 | 2904 | 7334 |
+| 360d | 2025-12-10 | 100 | 12516 | 1225 | 29388 | 2917 | 16201 |
+| last720d | 2024-12-15 | 100 | 13586 | 1225 | 32832 | 2917 | 24061 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [opencode-darwin-arm64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-darwin-arm64.zip) | 110.2 MiB | `native/darwin/arm64` |
-| [opencode-darwin-x64-baseline.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-darwin-x64-baseline.zip) | 110.3 MiB | `native/darwin/x64` |
-| [opencode-darwin-x64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-darwin-x64.zip) | 110.3 MiB | `native/darwin/x64` |
-| [opencode-desktop-linux-aarch64.rpm](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-aarch64.rpm) | 209.0 MiB | `native/linux/arm64` |
-| [opencode-desktop-linux-amd64.deb](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-amd64.deb) | 247.2 MiB | `native/linux/x64` |
-| [opencode-desktop-linux-arm64.AppImage](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-arm64.AppImage) | 310.1 MiB | `native/linux/arm64` |
-| [opencode-desktop-linux-arm64.deb](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-arm64.deb) | 237.4 MiB | `native/linux/arm64` |
-| [opencode-desktop-linux-x86_64.AppImage](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-x86_64.AppImage) | 310.5 MiB | `native/linux/x64` |
-| [opencode-desktop-linux-x86_64.rpm](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-x86_64.rpm) | 218.2 MiB | `native/linux/x64` |
-| [opencode-desktop-mac-arm64.app.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-arm64.app.tar.gz) | 298.0 MiB | `native/linux/arm64` |
-| [opencode-desktop-mac-arm64.dmg](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-arm64.dmg) | 329.1 MiB | `other` |
-| [opencode-desktop-mac-arm64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-arm64.zip) | 298.1 MiB | `other` |
-| [opencode-desktop-mac-x64.app.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-x64.app.tar.gz) | 304.7 MiB | `native/unknown` |
-| [opencode-desktop-mac-x64.dmg](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-x64.dmg) | 337.9 MiB | `other` |
-| [opencode-desktop-mac-x64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-x64.zip) | 304.9 MiB | `other` |
-| [opencode-desktop-win-arm64.exe](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-win-arm64.exe) | 250.2 MiB | `other` |
-| [opencode-desktop-win-x64.exe](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-win-x64.exe) | 262.9 MiB | `other` |
-| [opencode-linux-arm64-musl.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-arm64-musl.tar.gz) | 122.1 MiB | `native/linux/arm64/musl` |
-| [opencode-linux-arm64.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-arm64.tar.gz) | 123.3 MiB | `native/linux/arm64` |
-| [opencode-linux-x64-baseline-musl.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-x64-baseline-musl.tar.gz) | 124.4 MiB | `native/unknown` |
-| [opencode-linux-x64-baseline.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-x64-baseline.tar.gz) | 125.0 MiB | `native/unknown` |
-| [opencode-linux-x64-musl.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-x64-musl.tar.gz) | 124.4 MiB | `native/unknown` |
-| [opencode-linux-x64.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-x64.tar.gz) | 125.0 MiB | `native/unknown` |
-| [opencode-windows-arm64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-windows-arm64.zip) | 119.9 MiB | `native/win/arm64` |
-| [opencode-windows-x64-baseline.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-windows-x64-baseline.zip) | 126.8 MiB | `native/win/x64` |
-| [opencode-windows-x64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-windows-x64.zip) | 126.8 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/anomalyco/opencode/releases/download/v2.4.4/SHA256SUMS) | 2.5 KiB | `other` |
+| [opencode-darwin-arm64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-darwin-arm64.zip) | 112.0 MiB | `native/darwin/arm64` |
+| [opencode-darwin-x64-baseline.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-darwin-x64-baseline.zip) | 112.2 MiB | `native/darwin/x64` |
+| [opencode-darwin-x64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-darwin-x64.zip) | 112.2 MiB | `native/darwin/x64` |
+| [opencode-desktop-linux-aarch64.rpm](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-linux-aarch64.rpm) | 210.1 MiB | `native/linux/arm64` |
+| [opencode-desktop-linux-amd64.deb](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-linux-amd64.deb) | 248.9 MiB | `native/linux/x64` |
+| [opencode-desktop-linux-arm64.AppImage](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-linux-arm64.AppImage) | 312.0 MiB | `native/linux/arm64` |
+| [opencode-desktop-linux-arm64.deb](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-linux-arm64.deb) | 238.9 MiB | `native/linux/arm64` |
+| [opencode-desktop-linux-x86_64.AppImage](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-linux-x86_64.AppImage) | 312.8 MiB | `native/linux/x64` |
+| [opencode-desktop-linux-x86_64.rpm](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-linux-x86_64.rpm) | 219.7 MiB | `native/linux/x64` |
+| [opencode-desktop-mac-arm64.app.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-mac-arm64.app.tar.gz) | 299.8 MiB | `native/linux/arm64` |
+| [opencode-desktop-mac-arm64.dmg](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-mac-arm64.dmg) | 331.1 MiB | `other` |
+| [opencode-desktop-mac-arm64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-mac-arm64.zip) | 299.9 MiB | `other` |
+| [opencode-desktop-mac-x64.app.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-mac-x64.app.tar.gz) | 306.7 MiB | `native/unknown` |
+| [opencode-desktop-mac-x64.dmg](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-mac-x64.dmg) | 340.0 MiB | `other` |
+| [opencode-desktop-mac-x64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-mac-x64.zip) | 306.8 MiB | `other` |
+| [opencode-desktop-win-arm64.exe](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-win-arm64.exe) | 251.6 MiB | `other` |
+| [opencode-desktop-win-x64.exe](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-desktop-win-x64.exe) | 264.4 MiB | `other` |
+| [opencode-linux-arm64-musl.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-linux-arm64-musl.tar.gz) | 124.1 MiB | `native/linux/arm64/musl` |
+| [opencode-linux-arm64.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-linux-arm64.tar.gz) | 125.1 MiB | `native/linux/arm64` |
+| [opencode-linux-x64-baseline-musl.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-linux-x64-baseline-musl.tar.gz) | 126.7 MiB | `native/unknown` |
+| [opencode-linux-x64-baseline.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-linux-x64-baseline.tar.gz) | 127.2 MiB | `native/unknown` |
+| [opencode-linux-x64-musl.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-linux-x64-musl.tar.gz) | 126.7 MiB | `native/unknown` |
+| [opencode-linux-x64.tar.gz](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-linux-x64.tar.gz) | 127.2 MiB | `native/unknown` |
+| [opencode-windows-arm64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-windows-arm64.zip) | 121.6 MiB | `native/win/arm64` |
+| [opencode-windows-x64-baseline.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-windows-x64-baseline.zip) | 128.6 MiB | `native/win/x64` |
+| [opencode-windows-x64.zip](https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-windows-x64.zip) | 128.6 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/anomalyco/opencode/releases/download/v2.4.5/SHA256SUMS) | 2.5 KiB | `other` |
 
 ## Improve this data
 
@@ -96,4 +96,4 @@ Install metadata for opencode lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:10:09Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:41:32Z._
