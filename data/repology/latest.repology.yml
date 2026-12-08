@@ -1,11 +1,123 @@
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: opencode
+  binname: opencode
+  visiblename: opencode
+  version: 2.4.4
+  origversion: 2.4.4-1
+  status: outdated
+  summary: The open source coding agent
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: opencode
+  binname: opencode-desktop
+  visiblename: opencode-desktop
+  version: 2.4.4
+  origversion: 2.4.4-1
+  status: outdated
+  summary: The open source coding agent (desktop app)
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: opencode
+  visiblename: opencode
+  version: 0.3.112
+  origversion: null
+  status: outdated
+  summary: AI coding agent built for the terminal
+  maintainers:
+    - mk337337@gmail.com
+    - delafthi@pm.me
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: opencode
+  visiblename: opencode
+  version: 1.1.14
+  origversion: null
+  status: outdated
+  summary: AI coding agent built for the terminal
+  maintainers:
+    - delafthi@pm.me
+  licenses:
+    - MIT
+- repo: gentoo_ovl_guru
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.4.3
+  origversion: null
+  status: legacy
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
+    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: opencode
+  binname: opencode
+  visiblename: opencode
+  version: 2.4.3
+  origversion: 2.4.3-1
+  status: outdated
+  summary: The open source coding agent
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: opencode
+  binname: opencode-desktop
+  visiblename: opencode-desktop
+  version: 2.4.3
+  origversion: 2.4.3-1
+  status: outdated
+  summary: The open source coding agent (desktop app)
+  licenses:
+    - MIT
+- repo: gentoo_ovl_guru
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.3.2
+  origversion: null
+  status: legacy
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
+    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: gentoo_ovl_guru
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.3.0
+  origversion: null
+  status: legacy
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
+    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
 - repo: alt_p11
   srcname: opencode
   binnames:
     - opencode
     - opencode-desktop
   visiblename: opencode
-  version: 2.3.0
-  origversion: 2.3.0-alt0.p11.1
+  version: 2.4.1
+  origversion: 2.4.1-alt1.p11.1
   status: outdated
   summary: AI coding agent for the terminal
   maintainers:
@@ -14,14 +126,62 @@
     - MIT
   categories:
     - Development/Other
+- repo: homebrew
+  srcname: opencode
+  visiblename: opencode
+  version: 2.4.5
+  origversion: null
+  status: newest
+  summary: AI coding agent, built for the terminal
+- repo: liguros_develop
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 1.19.6
+  origversion: null
+  status: legacy
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
+    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.3.0
+  origversion: null
+  status: legacy
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
+    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: opencode
+  binname: opencode-desktop
+  visiblename: opencode-desktop
+  version: 2.2.7
+  origversion: 2.2.7-1
+  status: outdated
+  summary: The open source coding agent (desktop app)
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: opencode
   binnames:
     - opencode
     - opencode-desktop
   visiblename: opencode
-  version: 2.4.3
-  origversion: 2.4.3-alt1
+  version: 2.4.5
+  origversion: 2.4.5-alt2
   status: newest
   summary: AI coding agent for the terminal
   maintainers:
@@ -35,8 +195,8 @@
   srcname: opencode
   binname: opencode-desktop
   visiblename: opencode-desktop
-  version: 2.4.3
-  origversion: 2.4.3-1
+  version: 2.4.5
+  origversion: 2.4.5-1
   status: newest
   summary: The open source coding agent (desktop app)
   licenses:
@@ -46,8 +206,8 @@
   srcname: opencode
   binname: opencode
   visiblename: opencode
-  version: 2.4.3
-  origversion: 2.4.3-1
+  version: 2.4.5
+  origversion: 2.4.5-1
   status: newest
   summary: The open source coding agent
   licenses:
@@ -79,16 +239,16 @@
 - repo: chocolatey
   binname: opencode
   visiblename: opencode
-  version: 1.19.6
+  version: 2.4.5
   origversion: null
-  status: outdated
+  status: newest
   summary: The open source AI coding agent
 - repo: chromebrew
   srcname: opencode
   visiblename: opencode
-  version: 2.4.2
+  version: 2.4.5
   origversion: null
-  status: outdated
+  status: newest
   summary: The open source coding agent.
   licenses:
     - MIT
@@ -96,7 +256,7 @@
   srcname: misc/opencode
   binname: opencode
   visiblename: misc/opencode
-  version: 2.4.2
+  version: 2.4.4
   origversion: null
   status: outdated
   summary: AI coding agent for the terminal
@@ -107,22 +267,7 @@
 - repo: gentoo_ovl_guru
   srcname: dev-util/opencode-bin
   visiblename: dev-util/opencode-bin
-  version: 1.19.6
-  origversion: null
-  status: legacy
-  summary: The open source coding agent
-  maintainers:
-    - kupravagoodman@proton.me
-    - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - dev-util
-- repo: gentoo_ovl_guru
-  srcname: dev-util/opencode-bin
-  visiblename: dev-util/opencode-bin
-  version: 2.4.3
+  version: 2.4.5
   origversion: null
   status: newest
   summary: The open source coding agent
@@ -137,51 +282,6 @@
 - repo: gentoo_ovl_guru
   srcname: dev-util/opencode-bin
   visiblename: dev-util/opencode-bin
-  version: 2.3.2
-  origversion: null
-  status: legacy
-  summary: The open source coding agent
-  maintainers:
-    - kupravagoodman@proton.me
-    - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - dev-util
-- repo: gentoo_ovl_guru
-  srcname: dev-util/opencode-bin
-  visiblename: dev-util/opencode-bin
-  version: 2.4.2
-  origversion: null
-  status: legacy
-  summary: The open source coding agent
-  maintainers:
-    - kupravagoodman@proton.me
-    - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - dev-util
-- repo: gentoo_ovl_guru
-  srcname: dev-util/opencode-bin
-  visiblename: dev-util/opencode-bin
-  version: 2.3.0
-  origversion: null
-  status: legacy
-  summary: The open source coding agent
-  maintainers:
-    - kupravagoodman@proton.me
-    - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - dev-util
-- repo: liguros_develop
-  srcname: dev-util/opencode-bin
-  visiblename: dev-util/opencode-bin
   version: 1.19.6
   origversion: null
   status: legacy
@@ -197,7 +297,7 @@
 - repo: liguros_develop
   srcname: dev-util/opencode-bin
   visiblename: dev-util/opencode-bin
-  version: 2.3.0
+  version: 2.3.2
   origversion: null
   status: legacy
   summary: The open source coding agent
@@ -209,6 +309,106 @@
     - MIT
   categories:
     - dev-util
+- repo: liguros_develop
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.4.3
+  origversion: null
+  status: legacy
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
+    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.4.5
+  origversion: null
+  status: newest
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
+    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: macports
+  srcname: llm/opencode
+  binname: opencode
+  visiblename: opencode
+  version: 2.4.5
+  origversion: null
+  status: newest
+  summary: OpenCode, an open source AI coding agent
+  maintainers:
+    - oakimov@github
+    - breun@macports
+    - breun@github
+  licenses:
+    - MIT
+  categories:
+    - llm
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: opencode
+  binname: opencode
+  visiblename: opencode
+  version: 2.2.7
+  origversion: 2.2.7-1
+  status: outdated
+  summary: The open source coding agent
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: opencode
+  visiblename: opencode
+  version: 1.19.3
+  origversion: null
+  status: outdated
+  summary: AI coding agent built for the terminal
+  maintainers:
+    - delafthi@pm.me
+    - nixpkgs@duskyelf.me
+    - graham@grahambennett.org
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: opencode
+  visiblename: opencode
+  version: 2.3.0
+  origversion: null
+  status: outdated
+  summary: AI coding agent built for the terminal
+  maintainers:
+    - delafthi@pm.me
+    - duskyelf.dev+nixpkgs@gmail.com
+    - graham@grahambennett.org
+    - mishowhd@github
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: opencode
+  visiblename: opencode
+  version: 2.4.4
+  origversion: null
+  status: outdated
+  summary: AI coding agent built for the terminal
+  maintainers:
+    - delafthi@pm.me
+    - duskyelf.dev+nixpkgs@gmail.com
+    - graham@grahambennett.org
+    - mishowhd@github
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
 - repo: openmandriva_rolling
   subrepo: main/release
   srcname: opencode
@@ -227,184 +427,6 @@
     - MIT
   categories:
     - Development/Other
-- repo: liguros_develop
-  srcname: dev-util/opencode-bin
-  visiblename: dev-util/opencode-bin
-  version: 2.4.2
-  origversion: null
-  status: legacy
-  summary: The open source coding agent
-  maintainers:
-    - kupravagoodman@proton.me
-    - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - dev-util
-- repo: liguros_develop
-  srcname: dev-util/opencode-bin
-  visiblename: dev-util/opencode-bin
-  version: 2.3.2
-  origversion: null
-  status: legacy
-  summary: The open source coding agent
-  maintainers:
-    - kupravagoodman@proton.me
-    - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - dev-util
-- repo: liguros_develop
-  srcname: dev-util/opencode-bin
-  visiblename: dev-util/opencode-bin
-  version: 2.4.3
-  origversion: null
-  status: newest
-  summary: The open source coding agent
-  maintainers:
-    - kupravagoodman@proton.me
-    - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - dev-util
-- repo: macports
-  srcname: llm/opencode
-  binname: opencode
-  visiblename: opencode
-  version: 2.4.3
-  origversion: null
-  status: newest
-  summary: OpenCode, an open source AI coding agent
-  maintainers:
-    - oakimov@github
-    - breun@macports
-    - breun@github
-  licenses:
-    - MIT
-  categories:
-    - llm
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: opencode
-  binname: opencode-desktop
-  visiblename: opencode-desktop
-  version: 2.2.7
-  origversion: 2.2.7-1
-  status: outdated
-  summary: The open source coding agent (desktop app)
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: opencode
-  binname: opencode
-  visiblename: opencode
-  version: 2.2.7
-  origversion: 2.2.7-1
-  status: outdated
-  summary: The open source coding agent
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: opencode
-  binname: opencode
-  visiblename: opencode
-  version: 2.4.2
-  origversion: 2.4.2-1
-  status: outdated
-  summary: The open source coding agent
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: opencode
-  binname: opencode-desktop
-  visiblename: opencode-desktop
-  version: 2.4.2
-  origversion: 2.4.2-1
-  status: outdated
-  summary: The open source coding agent (desktop app)
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: opencode
-  binname: opencode-desktop
-  visiblename: opencode-desktop
-  version: 2.4.2
-  origversion: 2.4.2-1
-  status: outdated
-  summary: The open source coding agent (desktop app)
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: opencode
-  binname: opencode
-  visiblename: opencode
-  version: 2.4.2
-  origversion: 2.4.2-1
-  status: outdated
-  summary: The open source coding agent
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: opencode
-  visiblename: opencode
-  version: 0.3.112
-  origversion: null
-  status: outdated
-  summary: AI coding agent built for the terminal
-  maintainers:
-    - mk337337@gmail.com
-    - delafthi@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: opencode
-  visiblename: opencode
-  version: 1.1.14
-  origversion: null
-  status: outdated
-  summary: AI coding agent built for the terminal
-  maintainers:
-    - delafthi@pm.me
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
-  srcname: opencode
-  visiblename: opencode
-  version: 1.19.3
-  origversion: null
-  status: outdated
-  summary: AI coding agent built for the terminal
-  maintainers:
-    - delafthi@pm.me
-    - nixpkgs@duskyelf.me
-    - graham@grahambennett.org
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: opencode
-  visiblename: opencode
-  version: 2.4.1
-  origversion: null
-  status: outdated
-  summary: AI coding agent built for the terminal
-  maintainers:
-    - delafthi@pm.me
-    - duskyelf.dev+nixpkgs@gmail.com
-    - graham@grahambennett.org
-    - mishowhd@github
-    - xiaoxiangmoe@gmail.com
-  licenses:
-    - MIT
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: opencode
@@ -413,8 +435,8 @@
     - opencode-web
     - opencode-pty
   visiblename: opencode
-  version: 2.4.3
-  origversion: 2.4.3-1
+  version: 2.4.5
+  origversion: 2.4.5-1
   status: newest
   summary: Open-source AI coding agent
   maintainers:
@@ -447,28 +469,32 @@
   summary: AI coding agent built for the terminal
   maintainers:
     - christian.brinkmann09@gmail.com
-- repo: parabola
-  subrepo: extra
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: opencode
-  binname: opencode-desktop
-  visiblename: opencode-desktop
-  version: 2.2.6
-  origversion: 2.2.6-1
-  status: outdated
-  summary: The open source coding agent (desktop app)
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: opencode
-  binname: opencode
+  binnames:
+    - opencode
   visiblename: opencode
-  version: 2.2.6
-  origversion: 2.2.6-1
+  version: 2.3.2
+  origversion: 2.3.2-0parrot1
   status: outdated
-  summary: The open source coding agent
-  licenses:
-    - MIT
+  maintainers:
+    - team@parrotsec.org
+  categories:
+    - utils
+- repo: parrot
+  subrepo: parrot/main
+  srcname: opencode
+  binnames:
+    - opencode
+  visiblename: opencode
+  version: 2.3.2
+  origversion: 2.3.2-0parrot1
+  status: outdated
+  maintainers:
+    - team@parrotsec.org
+  categories:
+    - utils
 - repo: pisi_main
   subrepo: main
   srcname: programming/tool/opencode
@@ -485,7 +511,7 @@
   subrepo: main
   binname: opencode
   visiblename: opencode
-  version: 2.4.3
+  version: 2.4.5
   origversion: null
   status: newest
   licenses:
@@ -570,36 +596,3 @@
     - MIT
   categories:
     - Unspecified
-- repo: homebrew
-  srcname: opencode
-  visiblename: opencode
-  version: 2.4.3
-  origversion: null
-  status: newest
-  summary: AI coding agent, built for the terminal
-- repo: parrot
-  subrepo: parrot/main
-  srcname: opencode
-  binnames:
-    - opencode
-  visiblename: opencode
-  version: 2.3.2
-  origversion: 2.3.2-0parrot1
-  status: outdated
-  maintainers:
-    - team@parrotsec.org
-  categories:
-    - utils
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: opencode
-  binnames:
-    - opencode
-  visiblename: opencode
-  version: 2.3.2
-  origversion: 2.3.2-0parrot1
-  status: outdated
-  maintainers:
-    - team@parrotsec.org
-  categories:
-    - utils
