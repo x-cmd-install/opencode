@@ -14,15 +14,15 @@ x install opencode
 
 ## Code insight
 
-Total: **2,664,423** lines of code across **11391** files in the top 5 languages.
+Total: **2,671,963** lines of code across **11395** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,069,672 | 18,706 | 87,839 | 3521 |
-| TypeScript | 781,977 | 55,363 | 58,573 | 4561 |
-| Json | 501,530 | 0 | 11 | 2440 |
-| Tsx | 148,457 | 5,541 | 9,655 | 690 |
-| Css | 50,230 | 3,794 | 7,966 | 179 |
+| Rust | 1,071,699 | 18,430 | 87,827 | 3509 |
+| TypeScript | 785,431 | 55,573 | 58,786 | 4571 |
+| Json | 501,693 | 0 | 11 | 2442 |
+| Tsx | 148,976 | 5,577 | 9,687 | 693 |
+| Css | 50,360 | 3,786 | 7,987 | 180 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **2,664,423** lines of code across **11391** files in the top 5 languages
 ## Release
 
 - **Latest**: `process-daemon-v0.6.1` (2026-12-11)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 232,746 · **Forks**: 31,917 · **Open issues**: 36,575 · **Contributors**: 1,123
+- **Stars**: 232,988 · **Forks**: 31,974 · **Open issues**: 36,684 · **Contributors**: 1,123
 
 ## Totals (cumulative)
 
-- **Releases**: 917 · **Merged PRs**: 14392 · **Open PRs**: 1360 · **Closed issues**: 33512 · **Open issues**: 3063 · **Commits**: 29807
+- **Releases**: 917 · **Merged PRs**: 14536 · **Open PRs**: 1373 · **Closed issues**: 33622 · **Open issues**: 3062 · **Commits**: 29951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 21 | 2140 | 1259 | 1619 | 1111 | 2978 |
-| last60d | 2026-10-14 | 39 | 4304 | 1337 | 4476 | 2177 | 5188 |
-| 90d | 2026-09-14 | 45 | 5457 | 1355 | 7244 | 2771 | 6827 |
-| last180d | 2026-06-16 | 93 | 9162 | 1359 | 15040 | 3050 | 8863 |
-| 360d | 2025-12-18 | 100 | 13200 | 1360 | 29873 | 3063 | 17127 |
-| last720d | 2024-12-23 | 100 | 14388 | 1360 | 33512 | 3063 | 29807 |
+| 30d | 2026-11-14 | 20 | 2269 | 1285 | 1654 | 1110 | 3122 |
+| last60d | 2026-10-15 | 39 | 4380 | 1347 | 4485 | 2147 | 5332 |
+| 90d | 2026-09-15 | 44 | 5554 | 1367 | 7287 | 2766 | 6971 |
+| last180d | 2026-06-17 | 93 | 9304 | 1371 | 15065 | 3049 | 9007 |
+| 360d | 2025-12-19 | 100 | 13329 | 1372 | 29957 | 3062 | 17271 |
+| last720d | 2024-12-24 | 100 | 14532 | 1372 | 33622 | 3062 | 29951 |
 
 ## Release assets
 
@@ -87,6 +87,17 @@ Total: **2,664,423** lines of code across **11391** files in the top 5 languages
 | [opencode-windows-x64.zip](https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-windows-x64.zip) | 129.5 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/anomalyco/opencode/releases/download/v2.5.1/SHA256SUMS) | 2.5 KiB | `other` |
 
+## Distribution status
+
+Reported by **42** distros on [repology.org](https://repology.org/project/opencode). **12** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.5.1` | ✅ latest |
+| Homebrew | `2.5.1` | ✅ latest |
+| Nix unstable | `2.5.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.3.2` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for opencode lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `opencode` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +107,4 @@ Install metadata for opencode lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:25:19Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:14:46Z._
