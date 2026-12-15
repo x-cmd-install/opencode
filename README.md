@@ -14,14 +14,14 @@ x install opencode
 
 ## Code insight
 
-Total: **2,671,963** lines of code across **11395** files in the top 5 languages.
+Total: **2,717,779** lines of code across **11491** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,071,699 | 18,430 | 87,827 | 3509 |
-| TypeScript | 785,431 | 55,573 | 58,786 | 4571 |
-| Json | 501,693 | 0 | 11 | 2442 |
-| Tsx | 148,976 | 5,577 | 9,687 | 693 |
+| Rust | 1,107,861 | 18,543 | 90,070 | 3578 |
+| TypeScript | 792,430 | 55,950 | 59,219 | 4584 |
+| Json | 502,921 | 0 | 11 | 2452 |
+| Tsx | 150,353 | 5,609 | 9,785 | 697 |
 | Css | 50,360 | 3,786 | 7,987 | 180 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **2,671,963** lines of code across **11395** files in the top 5 languages
 ## Release
 
 - **Latest**: `process-daemon-v0.6.1` (2026-12-11)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 232,988 · **Forks**: 31,974 · **Open issues**: 36,684 · **Contributors**: 1,123
+- **Stars**: 233,327 · **Forks**: 32,023 · **Open issues**: 36,840 · **Contributors**: 1,123
 
 ## Totals (cumulative)
 
-- **Releases**: 917 · **Merged PRs**: 14536 · **Open PRs**: 1373 · **Closed issues**: 33622 · **Open issues**: 3062 · **Commits**: 29951
+- **Releases**: 917 · **Merged PRs**: 14744 · **Open PRs**: 1409 · **Closed issues**: 33747 · **Open issues**: 3093 · **Commits**: 30158
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 20 | 2269 | 1285 | 1654 | 1110 | 3122 |
-| last60d | 2026-10-15 | 39 | 4380 | 1347 | 4485 | 2147 | 5332 |
-| 90d | 2026-09-15 | 44 | 5554 | 1367 | 7287 | 2766 | 6971 |
-| last180d | 2026-06-17 | 93 | 9304 | 1371 | 15065 | 3049 | 9007 |
-| 360d | 2025-12-19 | 100 | 13329 | 1372 | 29957 | 3062 | 17271 |
-| last720d | 2024-12-24 | 100 | 14532 | 1372 | 33622 | 3062 | 29951 |
+| 30d | 2026-11-15 | 20 | 2464 | 1308 | 1690 | 1134 | 3335 |
+| last60d | 2026-10-16 | 38 | 4537 | 1382 | 4439 | 2126 | 5545 |
+| 90d | 2026-09-16 | 44 | 5723 | 1404 | 7323 | 2787 | 7184 |
+| last180d | 2026-06-18 | 92 | 9503 | 1408 | 15111 | 3079 | 9220 |
+| 360d | 2025-12-20 | 100 | 13528 | 1409 | 30053 | 3093 | 17484 |
+| last720d | 2024-12-25 | 100 | 14740 | 1409 | 33746 | 3093 | 30158 |
 
 ## Release assets
 
@@ -89,7 +89,7 @@ Total: **2,671,963** lines of code across **11395** files in the top 5 languages
 
 ## Distribution status
 
-Reported by **42** distros on [repology.org](https://repology.org/project/opencode). **12** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+Reported by **68** distros on [repology.org](https://repology.org/project/opencode). **27** are ✅ on the latest upstream release, **28** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -107,4 +107,4 @@ Install metadata for opencode lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:14:46Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:34:08Z._
