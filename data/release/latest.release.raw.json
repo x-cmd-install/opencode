@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 114364389,
       "digest": "sha256:bb743972e90a818371c432e7076646b7fb2872b94c8b3ebd31717de4c636253d",
-      "download_count": 11490,
+      "download_count": 25129,
       "created_at": "2026-12-20T07:28:01Z",
       "updated_at": "2026-12-20T07:28:09Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-darwin-arm64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 114622696,
       "digest": "sha256:49824b8285542ca3fa1650b0292ac67cc907b7b8371fa81c910281db9573043f",
-      "download_count": 133,
+      "download_count": 234,
       "created_at": "2026-12-20T07:28:01Z",
       "updated_at": "2026-12-20T07:28:09Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-darwin-x64-baseline.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 114622692,
       "digest": "sha256:2a428599e550cfd22b70a761c16d06b83f3e77f60ff6e136457e9bff33131caa",
-      "download_count": 848,
+      "download_count": 1866,
       "created_at": "2026-12-20T07:28:01Z",
       "updated_at": "2026-12-20T07:28:09Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-darwin-x64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 165035259,
       "digest": "sha256:7c177eec426b7c1420020f78ae45ace52ebc013974be0fb1393e251942ed3907",
-      "download_count": 214,
+      "download_count": 401,
       "created_at": "2026-12-20T07:28:01Z",
       "updated_at": "2026-12-20T07:28:11Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-linux-aarch64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 162152848,
       "digest": "sha256:be39967703c866ae75b9fe7cb30be967316b3bba93a506536f5f57f13e3fc98a",
-      "download_count": 917,
+      "download_count": 1768,
       "created_at": "2026-12-20T07:28:01Z",
       "updated_at": "2026-12-20T07:28:09Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-linux-amd64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 193554952,
       "digest": "sha256:43da02fedd0d78f187ccd75c190f68d1f69ff118758f210236946202296a3122",
-      "download_count": 95,
+      "download_count": 179,
       "created_at": "2026-12-20T07:28:09Z",
       "updated_at": "2026-12-20T07:28:21Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-linux-arm64.AppImage"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 148719128,
       "digest": "sha256:5aa1540be3658a0d4a89bfd71e9469e214bfc18508b14b637e4bd4d47fe2c031",
-      "download_count": 287,
+      "download_count": 534,
       "created_at": "2026-12-20T07:28:10Z",
       "updated_at": "2026-12-20T07:28:24Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-linux-arm64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 201751032,
       "digest": "sha256:8728e03bef567b5059a75d419e6b6bb255c49b5ed818fbfe8ea836616e046586",
-      "download_count": 465,
+      "download_count": 887,
       "created_at": "2026-12-20T07:28:10Z",
       "updated_at": "2026-12-20T07:28:22Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-linux-x86_64.AppImage"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 171790271,
       "digest": "sha256:cd18a8a0e828e339b3da8cb047b2976e23346f8d1084985eecff2cffbd1fe847",
-      "download_count": 312,
+      "download_count": 552,
       "created_at": "2026-12-20T07:28:10Z",
       "updated_at": "2026-12-20T07:28:20Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-linux-x86_64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 180439125,
       "digest": "sha256:88aec3f129d94581ee702eef80a1a8587b14b761280d607eb32827175affca17",
-      "download_count": 1385,
+      "download_count": 2902,
       "created_at": "2026-12-20T07:28:11Z",
       "updated_at": "2026-12-20T07:28:21Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-mac-arm64.dmg"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 180190336,
       "digest": "sha256:20af1d334cabf606299df88e18bd460328e5a5eee0e3f6ac34af21cd7edd197d",
-      "download_count": 205,
+      "download_count": 375,
       "created_at": "2026-12-20T07:28:21Z",
       "updated_at": "2026-12-20T07:28:30Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-mac-arm64.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 187416621,
       "digest": "sha256:6a7742a3815435487baa1b887aeb101f7fdd219eaa1d141152d6306f28806dd0",
-      "download_count": 412,
+      "download_count": 834,
       "created_at": "2026-12-20T07:28:21Z",
       "updated_at": "2026-12-20T07:28:32Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-mac-x64.dmg"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 187796957,
       "digest": "sha256:627f71551e728a99124491b4629edbfd0bd19a5c585a223a4e8a6ac3f126676e",
-      "download_count": 109,
+      "download_count": 154,
       "created_at": "2026-12-20T07:28:21Z",
       "updated_at": "2026-12-20T07:28:35Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-mac-x64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 158663560,
       "digest": "sha256:8fc00c73bad48487f96d99503695ac821c143b8a301ae474f2989ccd7658550f",
-      "download_count": 282,
+      "download_count": 543,
       "created_at": "2026-12-20T07:28:23Z",
       "updated_at": "2026-12-20T07:28:32Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-win-arm64.exe"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 168432008,
       "digest": "sha256:695356f591ef62c6f92768e17309e6caa5fca137bcc8ccf6834f80d175804267",
-      "download_count": 2333,
+      "download_count": 5523,
       "created_at": "2026-12-20T07:28:24Z",
       "updated_at": "2026-12-20T07:28:32Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-desktop-win-x64.exe"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 127089215,
       "digest": "sha256:adeb76353e16f91794f16ee5c3c7caf547d3af40d598fe6e85a7b4256a9f9ee4",
-      "download_count": 384,
+      "download_count": 844,
       "created_at": "2026-12-20T07:28:31Z",
       "updated_at": "2026-12-20T07:28:36Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-linux-arm64-musl.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 128178443,
       "digest": "sha256:503b9673ef2d38ff0ac9253388b9eb51a239d7d11af2fc8388d9872e0a67bba2",
-      "download_count": 1532,
+      "download_count": 4455,
       "created_at": "2026-12-20T07:28:32Z",
       "updated_at": "2026-12-20T07:28:37Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-linux-arm64.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 129808191,
       "digest": "sha256:117d1541f8474e1d0f3d1eac39e021d2797edd445f57a27ced0489a1dcab5ac3",
-      "download_count": 246,
+      "download_count": 724,
       "created_at": "2026-12-20T07:28:33Z",
       "updated_at": "2026-12-20T07:28:38Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-linux-x64-baseline-musl.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 130344867,
       "digest": "sha256:66c939505a2f03124afbe472501be419ab12c41458563ae09932c8bc6aa5072e",
-      "download_count": 668,
+      "download_count": 1398,
       "created_at": "2026-12-20T07:28:33Z",
       "updated_at": "2026-12-20T07:28:38Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-linux-x64-baseline.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 129808191,
       "digest": "sha256:117d1541f8474e1d0f3d1eac39e021d2797edd445f57a27ced0489a1dcab5ac3",
-      "download_count": 255,
+      "download_count": 572,
       "created_at": "2026-12-20T07:28:36Z",
       "updated_at": "2026-12-20T07:28:42Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-linux-x64-musl.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 130344867,
       "digest": "sha256:66c939505a2f03124afbe472501be419ab12c41458563ae09932c8bc6aa5072e",
-      "download_count": 7990,
+      "download_count": 19460,
       "created_at": "2026-12-20T07:28:36Z",
       "updated_at": "2026-12-20T07:28:42Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-linux-x64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 124509692,
       "digest": "sha256:e8bab42cbbb97230f08eb6cb62929037c15d41286f12b82a0b2efae314f61bbf",
-      "download_count": 413,
+      "download_count": 834,
       "created_at": "2026-12-20T07:28:38Z",
       "updated_at": "2026-12-20T07:28:45Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-windows-arm64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 131844369,
       "digest": "sha256:54bb4740b05b2be103e7dfaea15add8069a36eeffd4c3fbb940a69c2f1a0fa15",
-      "download_count": 378,
+      "download_count": 793,
       "created_at": "2026-12-20T07:28:39Z",
       "updated_at": "2026-12-20T07:28:44Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-windows-x64-baseline.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 131844363,
       "digest": "sha256:27c459b7507a9d1c9177130113ddfc030dd2002a6377492a619eb0d8719bed02",
-      "download_count": 13155,
+      "download_count": 33505,
       "created_at": "2026-12-20T07:28:39Z",
       "updated_at": "2026-12-20T07:28:45Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-windows-x64.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2338,
       "digest": "sha256:be863e60797a7e161b3f9432f0fb9d896fe3cea6feae67027934fb1437f507e6",
-      "download_count": 2094,
+      "download_count": 4852,
       "created_at": "2026-12-20T07:28:01Z",
       "updated_at": "2026-12-20T07:28:01Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/SHA256SUMS"
@@ -942,14 +942,14 @@
   "body": "### Highlights\n\n- **GUI plugins on Web and remote servers**: Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded. ([#73679](https://github.com/anomalyco/opencode/pull/73679), [#73713](https://github.com/anomalyco/opencode/pull/73713))\n- **Refined sidebar headers and grouping**: Collapsible **Pinned** and **Projects** headers, indented rows with a subtle guide rail, cleaner headers without inline chevrons, and **Show on row** shortened to **Show**. ([#73717](https://github.com/anomalyco/opencode/pull/73717))\n- **Infinite scroll in the Media panel**: Browse large sessions in one continuous list instead of clicking Newer and Older. Pages load as you scroll and stay cached when you scroll back up. ([#73639](https://github.com/anomalyco/opencode/pull/73639))\n\n### Core\n\n#### Improvements\n\n- Add optional `include=files` and conditional `revision` query parameters to `GET /api/plugin/gui` (plus `files` and `filesError` fields and updated `@opencode/client` bindings) so remote and Web clients fetch GUI plugin bundles once with extension, symlink, and size checks (512 files / 2 MiB per file / 16 MiB total) and skip re-downloading unchanged bundles. ([#73679](https://github.com/anomalyco/opencode/pull/73679))\n\n### Desktop\n\n#### Improvements\n\n- Run third-party experimental GUI plugins in OpenCode Web and against remote `opencode serve` instances in Desktop, scoping discovery, secrets, live refreshes, and reconnect resyncs to each server while keeping your host server's plugins loaded across server switches, preserving `local` access for host-server plugins, and filtering **Settings → Extensions → Plugins** to the selected server. ([#73679](https://github.com/anomalyco/opencode/pull/73679), [#73713](https://github.com/anomalyco/opencode/pull/73713))\n- Replace the **Media** panel's 24-item **Newer** / **Older** pagination with infinite scroll and windowed thumbnails, loading 48 files at a time and keeping loaded pages cached as you scroll back up. ([#73639](https://github.com/anomalyco/opencode/pull/73639))\n- Refine sidebar section headers and project grouping: add collapsible **Pinned** and **Projects** headers, indent rows with a subtle vertical guide rail under grouped headers, remove inline chevrons and project-badge dimming, match header height and spacing to session rows so toggling grouping does not jump, restore hover highlights, move **List options** onto the first automatic section header in **Recent** sort instead of a permanent **Sessions** header, and rename **Show on row** to **Show**. ([#73717](https://github.com/anomalyco/opencode/pull/73717))\n- Enable SVG `<text>` rendering inside the desktop image cache with pre-validated default fonts. ([#73632](https://github.com/anomalyco/opencode/pull/73632))\n- Speed up Desktop startup by streaming initial project and active-session lists off the UI thread, seeding pre-baked metadata for built-in plugins instead of booting them on launch, settling updater release-notes checks natively when nothing needs to be shown, reading a pre-merged default theme payload without scanning the full bundled catalog, and compiling secondary disk-plugin modules on demand with fewer filesystem scans. ([#73704](https://github.com/anomalyco/opencode/pull/73704), [#73705](https://github.com/anomalyco/opencode/pull/73705), [#73714](https://github.com/anomalyco/opencode/pull/73714), [#73746](https://github.com/anomalyco/opencode/pull/73746))\n- Speed up scrolling, side-pane resizing, and rendering across the timeline, viewers, sidebar, and panel menus—including at fractional display scaling—with GPU-accelerated scroll updates that stay active while a sticky timeline header is pinned, offscreen paint culling, lighter side-pane motion, partial redraws for looping animations, precompiled Metal pipelines on macOS, cached text and code-block rendering, compact glyph runs, leaner text and plugin-boot allocations, and a fluid **Context** panel layout. ([#73658](https://github.com/anomalyco/opencode/pull/73658), [#73668](https://github.com/anomalyco/opencode/pull/73668), [#73671](https://github.com/anomalyco/opencode/pull/73671), [#73680](https://github.com/anomalyco/opencode/pull/73680), [#73718](https://github.com/anomalyco/opencode/pull/73718), [#73726](https://github.com/anomalyco/opencode/pull/73726), [#73727](https://github.com/anomalyco/opencode/pull/73727), [#73737](https://github.com/anomalyco/opencode/pull/73737))\n- Lower idle and background CPU and GPU usage by releasing GPU resources when minimized or closed, pausing hidden server-health and automations polling, skipping streaming wakes for hidden, covered, minimized, or sleeping sibling windows, lowering idle polling for settled browser tabs, and sharing a single event-driven poller across remote-browser tunnels removing idle keepalive pings on loopback MCP App streams and 4 Hz polling on paused file previews, skipping unchanged remote cookie-mirror diffs, replacing 10 Hz polling on plugin-embedded web views with event-driven waits, retiring the idle storage JSON writer thread (skipping temporary DOM builds for smaller storage writes), and sharing cached/revalidated HTTP response bodies instead of cloning them. ([#73688](https://github.com/anomalyco/opencode/pull/73688), [#73690](https://github.com/anomalyco/opencode/pull/73690), [#73696](https://github.com/anomalyco/opencode/pull/73696), [#73709](https://github.com/anomalyco/opencode/pull/73709), [#73721](https://github.com/anomalyco/opencode/pull/73721), [#73724](https://github.com/anomalyco/opencode/pull/73724), [#73732](https://github.com/anomalyco/opencode/pull/73732), [#73740](https://github.com/anomalyco/opencode/pull/73740), [#73741](https://github.com/anomalyco/opencode/pull/73741), [#73748](https://github.com/anomalyco/opencode/pull/73748), [#73749](https://github.com/anomalyco/opencode/pull/73749), [#73744](https://github.com/anomalyco/opencode/pull/73744), [#73752](https://github.com/anomalyco/opencode/pull/73752))\n- Speed up sidebar navigation and tab switching by skipping offscreen sidebar sections, redundant closed-project and theme scans, and unnecessary tab-order copies, caching tab-strip session state and per-tab metadata across switches, deduplicating project worktrees faster, rendering only the newest screenful first when opening an unvisited session tab while older messages load in the background, and reducing row-height cache churn so switching between long sessions or viewing timelines in split panes and alternate reading widths avoids repeatedly decompressing full messages. ([#73683](https://github.com/anomalyco/opencode/pull/73683), [#73686](https://github.com/anomalyco/opencode/pull/73686), [#73687](https://github.com/anomalyco/opencode/pull/73687), [#73710](https://github.com/anomalyco/opencode/pull/73710), [#73715](https://github.com/anomalyco/opencode/pull/73715), [#73723](https://github.com/anomalyco/opencode/pull/73723), [#73733](https://github.com/anomalyco/opencode/pull/73733))\n- Keep the composer and interactive views responsive by preserving the composer across empty draft switches, revealing the **Default** effort button on hover without rebuilding it, caching unchanged plain-text prompts, skipping work for closed overlays, dropping redundant hover-transition allocations, and avoiding duplicate renders when plugin panels and views first mount or change dependencies. ([#73689](https://github.com/anomalyco/opencode/pull/73689), [#73707](https://github.com/anomalyco/opencode/pull/73707), [#73728](https://github.com/anomalyco/opencode/pull/73728), [#73729](https://github.com/anomalyco/opencode/pull/73729))\n- Reduce live session and streaming overhead by coalescing interleaved tool-progress updates across sessions and skipping parent-session redraws for child tool progress, formatting streaming Markdown tables incrementally by reusing settled rows and verified prefixes, tracking media flags, table widths, and reasoning headings without full rescans, detecting reply heading levels without reparsing full Markdown, keeping prefix caching active when math syntax appears only inside code blocks, skipping ANSI stripping on collapsed execute calls, and accelerating JSON string decoding on ARM64. ([#73660](https://github.com/anomalyco/opencode/pull/73660), [#73681](https://github.com/anomalyco/opencode/pull/73681), [#73697](https://github.com/anomalyco/opencode/pull/73697), [#73698](https://github.com/anomalyco/opencode/pull/73698), [#73700](https://github.com/anomalyco/opencode/pull/73700), [#73701](https://github.com/anomalyco/opencode/pull/73701), [#73720](https://github.com/anomalyco/opencode/pull/73720), [#73731](https://github.com/anomalyco/opencode/pull/73731))\n\n#### Bug fixes\n\n- Fix a crash when rendering compact glyphs after idle shadow-buffer trimming. ([#73682](https://github.com/anomalyco/opencode/pull/73682))\n- Sharpen text and fix smeared bold text in OpenCode Web by removing double-gamma correction on browser-rendered glyphs on Windows and Linux, re-enabling TrueType font hinting, and enabling WebGPU dual-source blending when supported. ([#73727](https://github.com/anomalyco/opencode/pull/73727))\n- Expose bold **PingFang** weights on macOS (supporting PingFang variation tables) so bold Chinese text renders with the right weight. ([#73737](https://github.com/anomalyco/opencode/pull/73737))\n- Render stock inverted (XOR) cursors on Windows with a contrasting halo so they stay visible against dark and light backgrounds. ([#73737](https://github.com/anomalyco/opencode/pull/73737))\n- Add native KDE Wallet support for importing Chromium and Electron browser cookies on Linux, reporting missing or invalid encryption keys instead of failing silently. ([#73670](https://github.com/anomalyco/opencode/pull/73670))\n- Clear the saved reading position when returning to the bottom of a timeline or replacing evicted history, so switching back to a session no longer jumps up to an old spot. ([#73638](https://github.com/anomalyco/opencode/pull/73638))\n- Fix uploading a project icon by clicking or dropping an image in **Project Settings** on OpenCode Web. ([#73630](https://github.com/anomalyco/opencode/pull/73630))\n- Stop truncating the active sidebar session title early at rest in **Manual** sort when the close button is hidden. ([#73627](https://github.com/anomalyco/opencode/pull/73627))\n- Keep sidebar session title weight steady on selection so selecting a row no longer shifts its text horizontally. ([#73717](https://github.com/anomalyco/opencode/pull/73717))\n- Smooth high-resolution mouse-wheel scrolling on Linux X11 and Wayland. ([#73680](https://github.com/anomalyco/opencode/pull/73680))\n- Keep macOS Core Animation caret offload disabled by default and out of fullscreen, and keep lost focus on the modal container in OpenCode Web. ([#73680](https://github.com/anomalyco/opencode/pull/73680))\n- Defer within-app promised-file drag writes on Linux until a drop is accepted. ([#73632](https://github.com/anomalyco/opencode/pull/73632))\n- Scope the OpenCode Web split-loader state to the active hook to avoid stale-loader conflicts, and preserve in-flight enter animations when a hold is extended. ([#73668](https://github.com/anomalyco/opencode/pull/73668))\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/anomalyco/opencode/releases/489798688/reactions",
-    "total_count": 46,
-    "+1": 17,
+    "total_count": 59,
+    "+1": 25,
     "-1": 0,
     "laugh": 0,
     "hooray": 7,
     "confused": 0,
-    "heart": 9,
-    "rocket": 10,
+    "heart": 12,
+    "rocket": 12,
     "eyes": 3
   }
 }
