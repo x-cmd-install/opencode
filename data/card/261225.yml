@@ -1,0 +1,244 @@
+about:
+  description: "The open source coding agent."
+  license: MIT
+  homepage: https://opencode.ai
+  head: 16cf4be
+  archived: false
+  latestVersion: "cli-rs-v0.1.0-preview.9"
+  latestRelease: "v2.6.7"
+  latestPrerelease: "cli-rs-v0.1.0-preview.9"
+  collectedAt: 2026-12-25T05:58:10Z
+timeline:
+  created: 2025-04-30
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-22
+  lastPrerelease: 2026-12-23
+popularity:
+  star: 236083
+  watcher: 887
+  fork: 32623
+  release: 927
+  contributor: 1127
+  pullRequest: 36544
+  issue: 38570
+language:
+  Rust: 63880912
+  TypeScript: 43230785
+  MDX: 27164559
+  JavaScript: 2092676
+  CSS: 1722467
+  Shell: 325071
+  PowerShell: 239837
+  Python: 100782
+  Nix: 26559
+  HTML: 16321
+  WGSL: 12829
+  C: 6636
+  Swift: 5789
+  Dockerfile: 525
+  Luau: 126
+totalBytes: 138825874
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 24
+    mergedPR: 3932
+    openPR: 1355
+    closedIssue: 2667
+    openIssue: 900
+    commit: 5056
+  last60d:
+    since: 2026-10-26
+    release: 45
+    mergedPR: 5900
+    openPR: 1460
+    closedIssue: 5237
+    openIssue: 1570
+    commit: 7089
+  last90d:
+    since: 2026-09-26
+    release: 53
+    mergedPR: 7493
+    openPR: 1486
+    closedIssue: 8521
+    openIssue: 2166
+    commit: 9059
+  last180d:
+    since: 2026-06-28
+    release: 99
+    mergedPR: 11430
+    openPR: 1494
+    closedIssue: 16696
+    openIssue: 2508
+    commit: 11069
+  last360d:
+    since: 2025-12-30
+    release: 100
+    mergedPR: 15547
+    openPR: 1494
+    closedIssue: 32039
+    openIssue: 2524
+    commit: 19375
+  last720d:
+    since: 2025-01-04
+    release: 100
+    mergedPR: 16896
+    openPR: 1494
+    closedIssue: 36046
+    openIssue: 2524
+    commit: 32344
+total:
+  release: 927
+  mergedPR: 16900
+  openPR: 1494
+  closedIssue: 36046
+  openIssue: 2524
+  commit: 32344
+---
+path: /home/runner/.x-repo/github.com/anomalyco/opencode
+collectedAt: 2026-12-25T06:00:12Z
+loc:
+  Rust:
+    code: 1371560
+    comments: 21073
+    blanks: 113200
+    files: 4106
+  TypeScript:
+    code: 824976
+    comments: 58706
+    blanks: 60835
+    files: 4627
+  Json:
+    code: 519818
+    comments: 0
+    blanks: 11
+    files: 2594
+  Tsx:
+    code: 151383
+    comments: 5647
+    blanks: 9845
+    files: 701
+  Css:
+    code: 50360
+    comments: 3786
+    blanks: 7987
+    files: 180
+  JavaScript:
+    code: 49068
+    comments: 3127
+    blanks: 2825
+    files: 187
+  C:
+    code: 23684
+    comments: 5425
+    blanks: 4114
+    files: 56
+  Svg:
+    code: 17022
+    comments: 25
+    blanks: 41
+    files: 1515
+  Scheme:
+    code: 6720
+    comments: 600
+    blanks: 1717
+    files: 36
+  CHeader:
+    code: 6660
+    comments: 2496
+    blanks: 1682
+    files: 23
+  Sh:
+    code: 5715
+    comments: 818
+    blanks: 345
+    files: 63
+  PowerShell:
+    code: 4351
+    comments: 450
+    blanks: 149
+    files: 14
+  Toml:
+    code: 3779
+    comments: 394
+    blanks: 478
+    files: 158
+  Yaml:
+    code: 2080
+    comments: 36
+    blanks: 17
+    files: 53
+  Python:
+    code: 1993
+    comments: 96
+    blanks: 263
+    files: 12
+  CMake:
+    code: 1447
+    comments: 154
+    blanks: 206
+    files: 6
+  Xml:
+    code: 742
+    comments: 0
+    blanks: 0
+    files: 11
+  Bash:
+    code: 556
+    comments: 40
+    blanks: 64
+    files: 5
+  Nix:
+    code: 371
+    comments: 424
+    blanks: 38
+    files: 4
+  WGSL:
+    code: 266
+    comments: 41
+    blanks: 36
+    files: 3
+  Sql:
+    code: 217
+    comments: 8
+    blanks: 5
+    files: 15
+  Swift:
+    code: 131
+    comments: 6
+    blanks: 20
+    files: 1
+  Dockerfile:
+    code: 126
+    comments: 46
+    blanks: 48
+    files: 9
+  Html:
+    code: 71
+    comments: 9
+    blanks: 0
+    files: 2
+  Autoconf:
+    code: 20
+    comments: 0
+    blanks: 2
+    files: 2
+  Markdown:
+    code: 0
+    comments: 41665
+    blanks: 13379
+    files: 465
+  Text:
+    code: 0
+    comments: 46764
+    blanks: 574
+    files: 103
+total:
+  code: 3049403
+  comments: 287651
+  blanks: 220872
+  files: 14951
+---
+
+---
