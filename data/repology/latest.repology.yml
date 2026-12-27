@@ -1,10 +1,13 @@
-- repo: chromebrew
-  srcname: opencode
-  visiblename: opencode
-  version: 2.6.5
-  origversion: null
-  status: outdated
-  summary: The open source coding agent.
+- repo: aur
+  srcname: opencode-beta
+  binname: opencode-beta
+  visiblename: opencode-beta
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
+  summary: OpenCode beta - the AI coding agent for the terminal
+  maintainers:
+    - thdxr@aur
   licenses:
     - MIT
 - repo: alt_p11
@@ -30,8 +33,8 @@
     - opencode-desktop
     - opencode-desktop-debuginfo
   visiblename: opencode
-  version: 2.6.6
-  origversion: 2.6.6-alt1
+  version: 2.6.7
+  origversion: 2.6.7-alt1
   status: newest
   summary: AI coding agent for the terminal
   maintainers:
@@ -45,9 +48,9 @@
   srcname: opencode
   binname: opencode-desktop
   visiblename: opencode-desktop
-  version: 2.6.4
-  origversion: 2.6.4-1
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
   summary: The open source coding agent (desktop app)
   licenses:
     - MIT
@@ -56,30 +59,18 @@
   srcname: opencode
   binname: opencode
   visiblename: opencode
-  version: 2.6.4
-  origversion: 2.6.4-1
-  status: outdated
-  summary: The open source coding agent
-  licenses:
-    - MIT
-- repo: aur
-  srcname: opencode-beta
-  binname: opencode-beta
-  visiblename: opencode-beta
-  version: 2.6.6
-  origversion: 2.6.6-1
+  version: 2.6.7
+  origversion: 2.6.7-1
   status: newest
-  summary: OpenCode beta - the AI coding agent for the terminal
-  maintainers:
-    - thdxr@aur
+  summary: The open source coding agent
   licenses:
     - MIT
 - repo: aur
   srcname: opencode-desktop-bin
   binname: opencode-desktop-bin
   visiblename: opencode-desktop-bin
-  version: 2.6.6
-  origversion: 2.6.6-1
+  version: 2.6.7
+  origversion: 2.6.7-1
   status: newest
   summary: OpenCode desktop client
   maintainers:
@@ -114,8 +105,8 @@
   srcname: opencode-desktop-git
   binname: opencode-desktop-git
   visiblename: opencode-desktop-git
-  version: 2.6.6.dev.r6454.gb7df667
-  origversion: 2.6.6.dev.r6454.gb7df667-1
+  version: 2.6.7.dev.r7024.g781a52d
+  origversion: 2.6.7.dev.r7024.g781a52d-1
   status: rolling
   summary: OpenCode desktop client (dev branch)
   maintainers:
@@ -126,8 +117,8 @@
   srcname: opencode-git
   binname: opencode-git
   visiblename: opencode-git
-  version: 2.6.6.r302.gb7df667
-  origversion: 2.6.6.r302.gb7df667-1
+  version: 2.6.7.r466.g87cd485
+  origversion: 2.6.7.r466.g87cd485-1
   status: rolling
   summary: The open source coding agent
   maintainers:
@@ -151,7 +142,7 @@
   visiblename: opencode
   version: 2.6.6
   origversion: null
-  status: newest
+  status: outdated
   summary: The open source AI coding agent
 - repo: chocolatey
   binname: opencode-desktop
@@ -167,12 +158,21 @@
   origversion: null
   status: legacy
   summary: OpenCode 2 is an open-source AI coding agent.
+- repo: chromebrew
+  srcname: opencode
+  visiblename: opencode
+  version: 2.6.5
+  origversion: null
+  status: outdated
+  summary: The open source coding agent.
+  licenses:
+    - MIT
 - repo: freebsd
   srcname: misc/opencode
   binname: opencode
   visiblename: misc/opencode
-  version: 2.5.1
-  origversion: 2.5.1_1
+  version: 2.6.6
+  origversion: null
   status: outdated
   summary: AI coding agent for the terminal
   maintainers:
@@ -189,7 +189,6 @@
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
   licenses:
     - MIT
   categories:
@@ -204,7 +203,20 @@
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: gentoo_ovl_guru
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.6.6
+  origversion: null
+  status: outdated
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
   licenses:
     - MIT
   categories:
@@ -214,12 +226,11 @@
   visiblename: dev-util/opencode-bin
   version: 2.6.5
   origversion: null
-  status: outdated
+  status: legacy
   summary: The open source coding agent
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
   licenses:
     - MIT
   categories:
@@ -234,7 +245,6 @@
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
   licenses:
     - MIT
   categories:
@@ -249,7 +259,6 @@
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
   licenses:
     - MIT
   categories:
@@ -264,7 +273,7 @@
 - repo: homebrew_casks
   srcname: opencode-desktop
   visiblename: OpenCode
-  version: 2.6.6
+  version: 2.6.7
   origversion: null
   status: newest
   summary: AI coding agent desktop client
@@ -278,7 +287,6 @@
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
   licenses:
     - MIT
   categories:
@@ -293,7 +301,6 @@
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
   licenses:
     - MIT
   categories:
@@ -308,7 +315,46 @@
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: vaur
+  srcname: opencode-v2-git
+  binname: opencode-v2-git
+  visiblename: opencode-v2-git
+  version: 2.0.30.412b2b1d85
+  origversion: 2.0.30.412b2b1d85-1
+  status: rolling
+  summary: The open source coding agent (version 2)
+  maintainers:
+    - 5unekku@aur
+  licenses:
+    - MIT
+- repo: liguros_develop
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.6.5
+  origversion: null
+  status: legacy
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
+  licenses:
+    - MIT
+  categories:
+    - dev-util
+- repo: liguros_develop
+  srcname: dev-util/opencode-bin
+  visiblename: dev-util/opencode-bin
+  version: 2.6.6
+  origversion: null
+  status: outdated
+  summary: The open source coding agent
+  maintainers:
+    - kupravagoodman@proton.me
+    - gentoo-bugzilla@vimja.email
   licenses:
     - MIT
   categories:
@@ -318,12 +364,11 @@
   visiblename: dev-util/opencode-bin
   version: 2.5.1
   origversion: null
-  status: outdated
+  status: legacy
   summary: The open source coding agent
   maintainers:
     - kupravagoodman@proton.me
     - gentoo-bugzilla@vimja.email
-    - ghostyn678+git@gmail.com
   licenses:
     - MIT
   categories:
@@ -332,7 +377,7 @@
   srcname: llm/opencode
   binname: opencode
   visiblename: opencode
-  version: 2.6.6
+  version: 2.6.7
   origversion: null
   status: newest
   summary: OpenCode, an open source AI coding agent
@@ -361,39 +406,17 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: opencode
-  binname: opencode
-  visiblename: opencode
+  binname: opencode-desktop
+  visiblename: opencode-desktop
   version: 2.5.1
   origversion: 2.5.1-1
   status: outdated
-  summary: The open source coding agent
+  summary: The open source coding agent (desktop app)
   licenses:
     - MIT
 - repo: manjaro_stable
   subrepo: extra
   srcname: opencode
-  binname: opencode-desktop
-  visiblename: opencode-desktop
-  version: 2.5.1
-  origversion: 2.5.1-1
-  status: outdated
-  summary: The open source coding agent (desktop app)
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: opencode
-  binname: opencode-desktop
-  visiblename: opencode-desktop
-  version: 2.5.1
-  origversion: 2.5.1-1
-  status: outdated
-  summary: The open source coding agent (desktop app)
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: opencode
   binname: opencode
   visiblename: opencode
   version: 2.5.1
@@ -402,14 +425,36 @@
   summary: The open source coding agent
   licenses:
     - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: opencode
+  binname: opencode
+  visiblename: opencode
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
+  summary: The open source coding agent
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: opencode
+  binname: opencode-desktop
+  visiblename: opencode-desktop
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
+  summary: The open source coding agent (desktop app)
+  licenses:
+    - MIT
 - repo: manjaro_unstable
   subrepo: extra
   srcname: opencode
   binname: opencode
   visiblename: opencode
-  version: 2.6.4
-  origversion: 2.6.4-1
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
   summary: The open source coding agent
   licenses:
     - MIT
@@ -418,9 +463,9 @@
   srcname: opencode
   binname: opencode-desktop
   visiblename: opencode-desktop
-  version: 2.6.4
-  origversion: 2.6.4-1
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
   summary: The open source coding agent (desktop app)
   licenses:
     - MIT
@@ -504,9 +549,9 @@
 - repo: nix_unstable
   srcname: opencode
   visiblename: opencode
-  version: 2.5.1
+  version: 2.6.7
   origversion: null
-  status: outdated
+  status: newest
   summary: AI coding agent built for the terminal
   maintainers:
     - delafthi@pm.me
@@ -519,10 +564,10 @@
 - repo: nix_unstable
   srcname: opencode-desktop
   visiblename: opencode-desktop
-  version: 2.5.1
+  version: 2.6.7
   origversion: null
-  status: outdated
-  summary: AI coding agent desktop client
+  status: newest
+  summary: OpenCode Desktop App
   maintainers:
     - delafthi@pm.me
     - duskyelf.dev+nixpkgs@gmail.com
@@ -557,8 +602,8 @@
     - opencode-web
     - opencode-pty
   visiblename: opencode
-  version: 2.5.1
-  origversion: 2.5.1-1
+  version: 2.6.6
+  origversion: 2.6.6-1
   status: outdated
   summary: Open-source AI coding agent
   maintainers:
@@ -573,12 +618,28 @@
   binnames:
     - opencode
   visiblename: opencode
-  version: 2.5.1
-  origversion: 2.5.1-2.1
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1.1
+  status: newest
   summary: AI coding agent for the terminal
   licenses:
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BlueOak-1.0.0 AND CC-BY-3.0 AND CC-BY-4.0 AND CC0-1.0 AND ISC AND MIT
+  categories:
+    - Unspecified
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: opencode-desktop
+  binnames:
+    - opencode-desktop
+    - opencode-desktop-debuginfo
+    - opencode-desktop-debugsource
+  visiblename: opencode-desktop
+  version: 2.6.0
+  origversion: 2.6.0-1.1
+  status: outdated
+  summary: Native desktop client for the OpenCode AI coding agent
+  licenses:
+    - 0BSD AND Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND Bitstream-Vera AND BSD-2-Clause AND BSD-3-Clause AND CC-BY-4.0 AND CC0-1.0 AND CDLA-Permissive-2.0 AND IJG AND ISC AND MIT AND OFL-1.1 AND Unicode-3.0 AND Unlicense AND Zlib
   categories:
     - Unspecified
 - repo: pacstall
@@ -595,9 +656,9 @@
   srcname: opencode-v2-bin
   binname: opencode-v2-bin
   visiblename: opencode-v2-bin
-  version: 2.5.1
-  origversion: 2.5.1-1
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
   summary: AI coding agent built for the terminal (V2)
   maintainers:
     - christian.brinkmann09@gmail.com
@@ -607,9 +668,9 @@
   binnames:
     - opencode
   visiblename: opencode
-  version: 2.6.1
-  origversion: 2.6.1-0parrot3
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-0parrot3
+  status: newest
   maintainers:
     - team@parrotsec.org
     - palinuro@parrotsec.org
@@ -621,9 +682,9 @@
   binnames:
     - opencode
   visiblename: opencode
-  version: 2.6.1
-  origversion: 2.6.1-0parrot3
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-0parrot3
+  status: newest
   maintainers:
     - team@parrotsec.org
     - palinuro@parrotsec.org
@@ -645,7 +706,7 @@
   subrepo: main
   binname: opencode
   visiblename: opencode
-  version: 2.6.6
+  version: 2.6.7
   origversion: null
   status: newest
   licenses:
@@ -654,7 +715,7 @@
   subrepo: extras
   binname: opencode-desktop
   visiblename: opencode-desktop
-  version: 2.6.6
+  version: 2.6.7
   origversion: null
   status: newest
   licenses:
@@ -663,7 +724,7 @@
   subrepo: versions
   binname: opencode2-desktop
   visiblename: opencode2-desktop
-  version: 2.6.6
+  version: 2.6.7
   origversion: null
   status: newest
   licenses:
@@ -672,7 +733,7 @@
   subrepo: versions
   binname: opencode2
   visiblename: opencode2
-  version: 2.6.6
+  version: 2.6.7
   origversion: null
   status: newest
   licenses:
@@ -700,8 +761,8 @@
   subrepo: extra
   srcname: opencode-desktop-bin
   visiblename: opencode-desktop-bin
-  version: 2.6.6
-  origversion: 2.6.6-1
+  version: 2.6.7
+  origversion: 2.6.7-1
   status: newest
   summary: The open source AI coding agent (CLI and desktop app)
   maintainers:
@@ -710,12 +771,14 @@
   srcname: opencode
   binname: opencode
   visiblename: opencode
-  version: 2.6.6
+  version: 2.6.7
   origversion: null
   status: newest
   summary: The open source AI coding agent
   maintainers:
     - gouranga.das.khulna@gmail.com
+  categories:
+    - AI
 - repo: terra_rawhide
   srcname: opencode
   binname: opencode
@@ -790,9 +853,9 @@
   srcname: opencode-cli
   binname: opencode-cli
   visiblename: opencode-cli
-  version: 2.5.1
-  origversion: 2.5.1-1.fcrawhide
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1.fcrawhide
+  status: newest
   summary: Open source AI coding agent for the terminal, IDE, and desktop
   maintainers:
     - cbrunofb@gmail.com
@@ -804,9 +867,9 @@
   srcname: opencode-cli
   binname: opencode-cli
   visiblename: opencode-cli
-  version: 2.5.1
-  origversion: 2.5.1-1.fcrawhide
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1.fcrawhide
+  status: newest
   summary: Open source AI coding agent for the terminal, IDE, and desktop
   maintainers:
     - cbrunofb@gmail.com
@@ -818,9 +881,9 @@
   srcname: opencode-cli
   binname: opencode-cli-bash-completion
   visiblename: opencode-cli-bash-completion
-  version: 2.5.1
-  origversion: 2.5.1-1.fcrawhide
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1.fcrawhide
+  status: newest
   summary: Bash completion for opencode-cli
   maintainers:
     - cbrunofb@gmail.com
@@ -832,9 +895,9 @@
   srcname: opencode-cli
   binname: opencode-cli-fish-completion
   visiblename: opencode-cli-fish-completion
-  version: 2.5.1
-  origversion: 2.5.1-1.fcrawhide
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1.fcrawhide
+  status: newest
   summary: Fish completion for opencode-cli
   maintainers:
     - cbrunofb@gmail.com
@@ -846,9 +909,9 @@
   srcname: opencode-cli
   binname: opencode-cli-zsh-completion
   visiblename: opencode-cli-zsh-completion
-  version: 2.5.1
-  origversion: 2.5.1-1.fcrawhide
-  status: outdated
+  version: 2.6.7
+  origversion: 2.6.7-1.fcrawhide
+  status: newest
   summary: Zsh completion for opencode-cli
   maintainers:
     - cbrunofb@gmail.com
@@ -856,3 +919,75 @@
     - MIT
   categories:
     - Unspecified
+- repo: vaur
+  srcname: opencode-beta
+  binname: opencode-beta
+  visiblename: opencode-beta
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
+  summary: OpenCode beta - the AI coding agent for the terminal
+  maintainers:
+    - thdxr@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: opencode-desktop-bin
+  binname: opencode-desktop-bin
+  visiblename: opencode-desktop-bin
+  version: 2.6.7
+  origversion: 2.6.7-1
+  status: newest
+  summary: OpenCode desktop client
+  maintainers:
+    - lapsus@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: opencode-bin
+  binname: opencode-bin
+  visiblename: opencode-bin
+  version: 1.19.6
+  origversion: 1.19.6-1
+  status: outdated
+  summary: The AI coding agent built for the terminal.
+  maintainers:
+    - thdxr@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: opencode-desktop-v1-bin
+  binname: opencode-desktop-v1-bin
+  visiblename: opencode-desktop-v1-bin
+  version: 1.19.6
+  origversion: 1.19.6-1
+  status: legacy
+  summary: OpenCode desktop client (1.x release line)
+  maintainers:
+    - lapsus@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: opencode-desktop-git
+  binname: opencode-desktop-git
+  visiblename: opencode-desktop-git
+  version: 2.6.7.dev.r7024.g781a52d
+  origversion: 2.6.7.dev.r7024.g781a52d-1
+  status: rolling
+  summary: OpenCode desktop client (dev branch)
+  maintainers:
+    - sashamtr@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: opencode-git
+  binname: opencode-git
+  visiblename: opencode-git
+  version: 2.6.7.r459.g3df3d3e
+  origversion: 2.6.7.r459.g3df3d3e-1
+  status: rolling
+  summary: The open source coding agent
+  maintainers:
+    - sashamtr@aur
+  licenses:
+    - MIT
