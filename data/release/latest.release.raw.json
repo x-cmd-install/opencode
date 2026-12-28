@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 113797936,
       "digest": "sha256:d9e33dc8611784f98bfdf290a43fa3cd08c6c3da81e241bea583fe09c728ce51",
-      "download_count": 50201,
+      "download_count": 58562,
       "created_at": "2026-12-22T10:05:40Z",
       "updated_at": "2026-12-22T10:05:48Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-arm64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 114055925,
       "digest": "sha256:f903b6fc3554c1531b8425da925681b14f29a489ca35858851731ed85d7754f1",
-      "download_count": 583,
+      "download_count": 753,
       "created_at": "2026-12-22T10:05:40Z",
       "updated_at": "2026-12-22T10:05:48Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-x64-baseline.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 114055924,
       "digest": "sha256:b13e35a091aa5660a878ec47f572665c954259de610bdcbbe8377f2a6ee9350c",
-      "download_count": 4222,
+      "download_count": 5057,
       "created_at": "2026-12-22T10:05:40Z",
       "updated_at": "2026-12-22T10:05:51Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-x64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 163182988,
       "digest": "sha256:6f0ef1fcbcf0db416d775c98b34506204828b1e478e11063c97a64fe20d0170c",
-      "download_count": 609,
+      "download_count": 648,
       "created_at": "2026-12-22T10:05:40Z",
       "updated_at": "2026-12-22T10:05:49Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-linux-aarch64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 158790296,
       "digest": "sha256:f328f3c9c6653a03705f5e2eb962e98198183f3320816abe133cd9c8b94b0d0e",
-      "download_count": 3667,
+      "download_count": 4297,
       "created_at": "2026-12-22T10:05:42Z",
       "updated_at": "2026-12-22T10:05:58Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-linux-amd64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 190876168,
       "digest": "sha256:a58ad58ba092e8d37c2bced52ab8c5656b278c80474bef8451e3c95a258fced9",
-      "download_count": 304,
+      "download_count": 351,
       "created_at": "2026-12-22T10:05:48Z",
       "updated_at": "2026-12-22T10:06:06Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-linux-arm64.AppImage"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 147024052,
       "digest": "sha256:cc5722fa87ee6aadd6cab9f82905b7421f2409261ece9bf587d545bb93f4ffc5",
-      "download_count": 1271,
+      "download_count": 1515,
       "created_at": "2026-12-22T10:05:49Z",
       "updated_at": "2026-12-22T10:05:55Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-linux-arm64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 196860408,
       "digest": "sha256:fb4107af00a74399028f8f3c12e747001c5897c6a40dba08a877c0fd96a276c2",
-      "download_count": 1664,
+      "download_count": 1932,
       "created_at": "2026-12-22T10:05:50Z",
       "updated_at": "2026-12-22T10:05:57Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-linux-x86_64.AppImage"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 168449523,
       "digest": "sha256:75c506b5c0b7c4058bd2238703a6cf38b8541fb9c5e82a147a1ecbf27252d874",
-      "download_count": 997,
+      "download_count": 1127,
       "created_at": "2026-12-22T10:05:52Z",
       "updated_at": "2026-12-22T10:05:58Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-linux-x86_64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 177564091,
       "digest": "sha256:b2a4ae8edd7df5692b5a5550aed2f7fd7307be54ec7cff7daf91d3514c3afdb6",
-      "download_count": 5047,
+      "download_count": 5868,
       "created_at": "2026-12-22T10:05:56Z",
       "updated_at": "2026-12-22T10:06:25Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-mac-arm64.dmg"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 177755315,
       "digest": "sha256:a285b0b404f34ae25abd31855878fc21e727af3785dc80cb9e7d37903834a8ac",
-      "download_count": 828,
+      "download_count": 951,
       "created_at": "2026-12-22T10:05:58Z",
       "updated_at": "2026-12-22T10:06:06Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-mac-arm64.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 184138300,
       "digest": "sha256:e0cbd668d3f36ae31fb0d74107ea8edbb35def100cf58041bb19ae0a55ac0541",
-      "download_count": 1801,
+      "download_count": 2161,
       "created_at": "2026-12-22T10:05:58Z",
       "updated_at": "2026-12-22T10:06:20Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-mac-x64.dmg"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 184474067,
       "digest": "sha256:d6fe61a87eb99a2925c1bf6d8b183c7bdd441b9166757788aebcff29b02ebcbb",
-      "download_count": 258,
+      "download_count": 314,
       "created_at": "2026-12-22T10:05:58Z",
       "updated_at": "2026-12-22T10:06:06Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-mac-x64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 156859784,
       "digest": "sha256:52a9249926f3423c4d98e527fab2701c7536046e34faa0fa2f34721ee9f38912",
-      "download_count": 1188,
+      "download_count": 1444,
       "created_at": "2026-12-22T10:06:06Z",
       "updated_at": "2026-12-22T10:06:13Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-win-arm64.exe"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 166459784,
       "digest": "sha256:a1c01f9824289eab1dbf34abcf0baf4c96d2bfcca121eb4f81ae53109b0c120c",
-      "download_count": 11489,
+      "download_count": 13437,
       "created_at": "2026-12-22T10:06:06Z",
       "updated_at": "2026-12-22T10:06:14Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-win-x64.exe"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 126516829,
       "digest": "sha256:5395ecbc685f6ead39d783c8fbb9cbdd0fbbd09b6435283e1ca7cb15f96074cc",
-      "download_count": 2619,
+      "download_count": 3096,
       "created_at": "2026-12-22T10:06:07Z",
       "updated_at": "2026-12-22T10:06:12Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-arm64-musl.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 127608651,
       "digest": "sha256:0dfa90d9c80b232d017b6d14432306e47ed491eb9e99efdf2a8c2b4e261ee184",
-      "download_count": 13331,
+      "download_count": 15618,
       "created_at": "2026-12-22T10:06:13Z",
       "updated_at": "2026-12-22T10:06:18Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-arm64.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 129238646,
       "digest": "sha256:18c3cc58bf2b81da9722d435e7af45609d194b3a504dc2cbf5806785176451a6",
-      "download_count": 1012,
+      "download_count": 1167,
       "created_at": "2026-12-22T10:06:14Z",
       "updated_at": "2026-12-22T10:06:18Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64-baseline-musl.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 129773307,
       "digest": "sha256:528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217",
-      "download_count": 5220,
+      "download_count": 6459,
       "created_at": "2026-12-22T10:06:15Z",
       "updated_at": "2026-12-22T10:06:20Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64-baseline.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 129238646,
       "digest": "sha256:18c3cc58bf2b81da9722d435e7af45609d194b3a504dc2cbf5806785176451a6",
-      "download_count": 1654,
+      "download_count": 2012,
       "created_at": "2026-12-22T10:06:19Z",
       "updated_at": "2026-12-22T10:06:24Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64-musl.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 129773307,
       "digest": "sha256:528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217",
-      "download_count": 44968,
+      "download_count": 54780,
       "created_at": "2026-12-22T10:06:19Z",
       "updated_at": "2026-12-22T10:06:25Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 123944932,
       "digest": "sha256:bef0125416678332c391f9ef3f806b4b83961350572017f8639c6ded2660c385",
-      "download_count": 2078,
+      "download_count": 2490,
       "created_at": "2026-12-22T10:06:20Z",
       "updated_at": "2026-12-22T10:06:25Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-arm64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 131273531,
       "digest": "sha256:3c983d26dba540fd984ba5c49af219ac5dc59067ee45ed3b293e500b6dbd3ea6",
-      "download_count": 2934,
+      "download_count": 3435,
       "created_at": "2026-12-22T10:06:20Z",
       "updated_at": "2026-12-22T10:06:26Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64-baseline.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 131273528,
       "digest": "sha256:f0714eb89b2dc8390b75f1a739f7ac6bd1a873b046db6673672dd9d8d939f1c2",
-      "download_count": 80161,
+      "download_count": 96426,
       "created_at": "2026-12-22T10:06:25Z",
       "updated_at": "2026-12-22T10:06:32Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2338,
       "digest": "sha256:142712108dee1656fab04c27aa0aa8602b70a017d12125b7392b04d5f6398ff6",
-      "download_count": 10667,
+      "download_count": 12880,
       "created_at": "2026-12-22T10:05:40Z",
       "updated_at": "2026-12-22T10:05:41Z",
       "browser_download_url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/SHA256SUMS"
