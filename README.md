@@ -14,15 +14,15 @@ x install opencode
 
 ## Code insight
 
-Total: **3,074,472** lines of code across **12264** files in the top 5 languages.
+Total: **3,100,706** lines of code across **12320** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,382,658 | 21,488 | 113,728 | 4096 |
-| TypeScript | 837,124 | 58,975 | 61,476 | 4633 |
-| Json | 525,681 | 0 | 11 | 2650 |
-| Tsx | 153,835 | 5,712 | 9,987 | 705 |
-| Css | 50,360 | 3,786 | 7,987 | 180 |
+| Rust | 1,392,130 | 21,570 | 114,776 | 4121 |
+| TypeScript | 847,740 | 59,408 | 62,418 | 4661 |
+| Json | 526,743 | 0 | 11 | 2652 |
+| Tsx | 153,929 | 5,717 | 9,991 | 705 |
+| Css | 50,449 | 3,822 | 8,006 | 181 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **3,074,472** lines of code across **12264** files in the top 5 languages
 ## Release
 
 - **Latest**: `cli-rs-v0.1.0-preview.11` (2026-12-29)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 238,092 · **Forks**: 33,040 · **Open issues**: 39,225 · **Contributors**: 1,131
+- **Stars**: 238,411 · **Forks**: 33,102 · **Open issues**: 39,330 · **Contributors**: 1,132
 
 ## Totals (cumulative)
 
-- **Releases**: 930 · **Merged PRs**: 17416 · **Open PRs**: 1452 · **Closed issues**: 36853 · **Open issues**: 2372 · **Commits**: 32860
+- **Releases**: 930 · **Merged PRs**: 17485 · **Open PRs**: 1505 · **Closed issues**: 36993 · **Open issues**: 2337 · **Commits**: 32929
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 25 | 4102 | 1361 | 2855 | 910 | 5103 |
-| last60d | 2026-11-01 | 38 | 6001 | 1410 | 5137 | 1485 | 7211 |
-| 90d | 2026-10-02 | 54 | 7747 | 1443 | 8663 | 2017 | 9294 |
-| last180d | 2026-07-04 | 100 | 11705 | 1452 | 16992 | 2352 | 11418 |
-| 360d | 2026-01-05 | 100 | 15972 | 1452 | 32597 | 2372 | 19577 |
-| last720d | 2025-01-10 | 100 | 17412 | 1452 | 36853 | 2372 | 32860 |
+| 30d | 2026-12-02 | 25 | 4089 | 1372 | 2883 | 885 | 5177 |
+| last60d | 2026-11-02 | 38 | 6015 | 1463 | 5183 | 1448 | 7285 |
+| 90d | 2026-10-03 | 54 | 7782 | 1495 | 8715 | 1983 | 9368 |
+| last180d | 2026-07-05 | 100 | 11752 | 1505 | 17060 | 2319 | 11492 |
+| 360d | 2026-01-06 | 100 | 16011 | 1505 | 32676 | 2337 | 19651 |
+| last720d | 2025-01-11 | 100 | 17481 | 1505 | 36993 | 2337 | 32929 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for opencode lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:15:07Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:48:22Z._
